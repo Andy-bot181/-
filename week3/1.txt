@@ -1,0 +1,9 @@
+x from main 5
+y from main 7
+x from myfunction 5
+y from myfunction 10
+
+Back from myfunction!
+
+x from main 5
+y from main 7
